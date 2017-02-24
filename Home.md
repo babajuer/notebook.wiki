@@ -6,14 +6,10 @@ boosatrap
 
 
 
-
-git@gitlab.com:kellydeli/pops.git
-
-
 Type
 
 Must be one of the following:
-
+```
 feat: A new feature
 fix: A bug fix
 docs: Documentation only changes
@@ -22,8 +18,8 @@ refactor: A code change that neither fixes a bug nor adds a feature
 perf: A code change that improves performance
 test: Adding missing or correcting existing tests
 chore: Changes to the build process or auxiliary tools and libraries such as documentation generation
-
-
+```
+```
 git status
 $ git commit -am "fix(KioskDetailAuditInfoService): managerMessage is undefined in certain cases"
 $ git commit -am "fix(Survey):  Put FSM in copy of the montly penalty email"
@@ -50,7 +46,7 @@ git stash pop
 $ git commit -am "fix(Survey):  Put FSM in copy of the montly penalty email"
 git flow feature publish
 
-
+```
 
 
 
@@ -76,7 +72,7 @@ _id:ObjectId('987f48e690d4f65c93fb9873')
 kiosk-intranet  安装注意node版本 nodejs <= 6.x
 
  bento.kellydeli.net
-
+```
 node -v
 nvm ls-remote
 nvm use v6.10.0
@@ -85,7 +81,7 @@ nvm install v6.10.0
 node -v
 yarn
 npm install
-
+```
 
 
 ********************************cmd1
@@ -480,6 +476,7 @@ $ history
 
 
 ******************test2
+```
  history
     1  ls
     2  node -v
@@ -846,12 +843,12 @@ $ history
   363  cd ../../
   364  cd docker/
   365  docker-compose up -d
-
+```
 
 
 
 ******************test3
-
+```
 $ history
     1  ls
     2  node -v
@@ -1210,7 +1207,7 @@ $ history
   355  docker-compose -f docker-compose.local.yml up -d
   356  docker ps
 
-
+```
 
 
 
