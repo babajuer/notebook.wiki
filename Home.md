@@ -89,7 +89,7 @@ npm install
 
 
 ********************************cmd1
-
+```
 $ history
     1  ls
     2  node -v
@@ -476,7 +476,7 @@ $ history
   383  bower install
   384  npm run dev
 
-
+```
 
 
 ******************test2
